@@ -1,0 +1,94 @@
+@media (max-width:1536px){
+
+    .conatiner,
+    .our-review,
+    .our-product,
+    .end,
+    .last{
+        flex-direction: row;
+    }
+
+    .image,
+    .caption{
+        width:45%;
+    }
+
+    .product1{
+        width:24%;
+    }
+
+    h1{font-size:50px;}
+    h2{font-size:42px;}
+    p{font-size:20px;}
+}
+
+@media (max-width:1280px){
+
+    .conatiner,
+    .our-review,
+    .our-product,
+    .end,
+    .last{
+        flex-direction: row;
+    }
+
+    .image,
+    .caption{
+        width:48%;
+    }
+
+    .product1{
+        width:31%;
+    }
+
+    h1{font-size:46px;}
+    h2{font-size:38px;}
+    p{font-size:18px;}
+}
+
+@media (max-width:1024px){
+
+    .conatiner,
+    .our-review,
+    .our-product,
+    .end,
+    .last{
+        flex-direction: row;
+    }
+
+    .image,
+    .caption{
+        width:48%;
+    }
+
+    .product1{
+        width:48%;
+    }
+
+    h1{font-size:42px;}
+    h2{font-size:34px;}
+    p{font-size:17px;}
+}
+
+@media (max-width:640px){
+
+    .conatiner,
+    .our-review,
+    .our-product,
+    .end,
+    .last{
+        flex-direction: column;
+    }
+
+    .image,
+    .caption,
+    .product1,
+    .card{
+        width:100%;
+    }
+
+    h1{font-size:32px;}
+    h2{font-size:26px;}
+    p{font-size:15px;}
+}
+
